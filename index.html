@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Noval Geovany — UI/UX & Usability Engineer</title>
+  <title>Noval Geovany - UI/UX & Usability Engineer</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -21,7 +21,6 @@
             muted: '#5A5955',
             line: '#E3E1DA',
             accent: '#0F3D3E',
-            'accent-hover': '#0A2B2C',
             'd-paper': '#111312',
             'd-surface': '#181B19',
             'd-ink': '#EDEDEA',
@@ -45,7 +44,6 @@
     }
   </style>
   <script>
-    // Apply saved theme before paint to prevent flash
     if (localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
       document.documentElement.classList.add('dark');
     }
@@ -61,27 +59,23 @@
       </a>
 
       <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-muted dark:text-d-muted">
-        <a href="#expertise" class="hover:text-ink dark:hover:text-d-ink transition-colors" data-i18n="nav_expertise">Expertise</a>
+        <a href="#expertise" class="hover:text-ink dark:hover:text-d-ink transition-colors" data-i18n="nav_expertise">Capabilities</a>
         <a href="#projects" class="hover:text-ink dark:hover:text-d-ink transition-colors" data-i18n="nav_work">Work</a>
-        <a href="#process" class="hover:text-ink dark:hover:text-d-ink transition-colors" data-i18n="nav_process">Process</a>
+        <a href="#deliverables" class="hover:text-ink dark:hover:text-d-ink transition-colors" data-i18n="nav_deliv">Deliverables</a>
         <a href="#contact" class="hover:text-ink dark:hover:text-d-ink transition-colors" data-i18n="nav_contact">Contact</a>
       </nav>
 
       <div class="flex items-center gap-2 shrink-0">
-        <!-- Language Toggle -->
         <div class="inline-flex items-center border border-line dark:border-d-line rounded-md p-0.5 bg-surface dark:bg-d-surface text-xs font-mono" role="group" aria-label="Language switch">
           <button type="button" id="lang-en" onclick="setLanguage('en')" class="px-2 py-1 rounded text-[11px] font-medium transition-colors">EN</button>
           <button type="button" id="lang-id" onclick="setLanguage('id')" class="px-2 py-1 rounded text-[11px] font-medium transition-colors">ID</button>
         </div>
 
-        <!-- Theme Toggle -->
         <button type="button" onclick="toggleTheme()" class="w-8 h-8 flex items-center justify-center rounded-md border border-line dark:border-d-line bg-surface dark:bg-d-surface text-ink dark:text-d-ink hover:border-ink/40 dark:hover:border-d-ink/40 transition-colors" aria-label="Toggle dark mode">
-          <!-- Sun (shown in dark mode) -->
           <svg class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
             <circle cx="12" cy="12" r="4"></circle>
             <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
           </svg>
-          <!-- Moon (shown in light mode) -->
           <svg class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
           </svg>
@@ -99,7 +93,6 @@
     <!-- HERO -->
     <section id="about" class="border-b border-line dark:border-d-line">
       <div class="max-w-6xl mx-auto px-6 py-14 lg:py-24 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-        
         <div class="lg:col-span-8 space-y-6">
           <p class="font-mono text-xs text-accent dark:text-d-accent tracking-wide uppercase" data-i18n="hero_role">
             UI/UX &amp; Usability Engineer &middot; Bandar Lampung
@@ -108,7 +101,7 @@
             Interfaces designed around how people actually read, decide, and click.
           </h1>
           <p class="text-base sm:text-lg text-muted dark:text-d-muted leading-relaxed max-w-2xl" data-i18n="hero_desc">
-            I'm Noval Geovany, an Industrial Engineering graduate specializing in usability testing, Figma interface design, and front-end implementation. I turn cluttered screens into clear, measurable products.
+            I'm Noval Geovany, an Industrial Engineering graduate focused on usability testing, Figma interface design, and responsive handoff. I help teams turn cluttered screens into clear products that users finish tasks on faster.
           </p>
           <div class="flex flex-wrap items-center gap-3 pt-2">
             <a href="#projects" class="px-5 py-2.5 bg-accent dark:bg-d-accent text-white dark:text-d-paper text-sm font-semibold rounded-md hover:opacity-90 transition-opacity" data-i18n="hero_cta_work">
@@ -137,16 +130,15 @@
             <span data-i18n="hero_status">Open for projects</span>
           </p>
         </div>
-
       </div>
     </section>
 
-    <!-- EXPERTISE -->
+    <!-- CAPABILITIES -->
     <section id="expertise" class="border-b border-line dark:border-d-line bg-surface dark:bg-d-surface transition-theme">
       <div class="max-w-6xl mx-auto px-6 py-16 lg:py-24">
         <div class="max-w-xl mb-12">
           <p class="font-mono text-xs text-muted dark:text-d-muted uppercase tracking-wide mb-2" data-i18n="exp_kicker">Capabilities</p>
-          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight" data-i18n="exp_title">What I actually help clients build</h2>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight" data-i18n="exp_title">Focused on UI/UX, backed by usability data</h2>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 border-t border-l border-line dark:border-d-line">
@@ -155,7 +147,7 @@
               <span class="font-mono text-xs text-accent dark:text-d-accent">01</span>
               <h3 class="text-lg font-bold mt-3 mb-2.5" data-i18n="exp_1_title">UX Research &amp; Usability Testing</h3>
               <p class="text-sm text-muted dark:text-d-muted leading-relaxed" data-i18n="exp_1_desc">
-                Finding where users hesitate or drop off using System Usability Scale (SUS), eye tracking (Tobii 4C), KLM timing, and heuristic audits.
+                Pinpointing where users hesitate or drop off using System Usability Scale (SUS), eye tracking (Tobii 4C), KLM timing, and heuristic audits.
               </p>
             </div>
             <p class="font-mono text-[11px] text-muted dark:text-d-muted">SUS &middot; Eye Tracking &middot; KLM &middot; Heuristics</p>
@@ -166,7 +158,7 @@
               <span class="font-mono text-xs text-accent dark:text-d-accent">02</span>
               <h3 class="text-lg font-bold mt-3 mb-2.5" data-i18n="exp_2_title">UI Design &amp; Prototyping</h3>
               <p class="text-sm text-muted dark:text-d-muted leading-relaxed" data-i18n="exp_2_desc">
-                Clear hierarchy, accessible contrast, reusable Figma components, and interactive prototypes that feel like real products.
+                Clear hierarchy, accessible contrast, reusable Figma components, and interactive prototypes that feel ready for real users.
               </p>
             </div>
             <p class="font-mono text-[11px] text-muted dark:text-d-muted">Figma &middot; Auto Layout &middot; Design Systems</p>
@@ -175,12 +167,12 @@
           <div class="p-8 border-r border-b border-line dark:border-d-line flex flex-col justify-between gap-8">
             <div>
               <span class="font-mono text-xs text-accent dark:text-d-accent">03</span>
-              <h3 class="text-lg font-bold mt-3 mb-2.5" data-i18n="exp_3_title">Front-End &amp; Web Implementation</h3>
+              <h3 class="text-lg font-bold mt-3 mb-2.5" data-i18n="exp_3_title">Design-to-Code Handoff</h3>
               <p class="text-sm text-muted dark:text-d-muted leading-relaxed" data-i18n="exp_3_desc">
-                Speaking the same language as developers—translating Figma frames cleanly into responsive HTML, Tailwind CSS, Laravel 12, and Filament.
+                Translating Figma layouts into clean responsive HTML and Tailwind CSS specs so developers ship exactly what was designed.
               </p>
             </div>
-            <p class="font-mono text-[11px] text-muted dark:text-d-muted">HTML/JS &middot; Tailwind &middot; Laravel 12</p>
+            <p class="font-mono text-[11px] text-muted dark:text-d-muted">HTML &middot; Tailwind CSS &middot; Responsive Specs</p>
           </div>
         </div>
       </div>
@@ -192,29 +184,29 @@
         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-10">
           <div>
             <p class="font-mono text-xs text-muted dark:text-d-muted uppercase tracking-wide mb-2" data-i18n="work_kicker">Selected Work</p>
-            <h2 class="text-2xl sm:text-3xl font-bold tracking-tight" data-i18n="work_title">Case Studies</h2>
+            <h2 class="text-2xl sm:text-3xl font-bold tracking-tight" data-i18n="work_title">UI/UX &amp; Web Case Studies</h2>
           </div>
 
           <div class="inline-flex bg-surface dark:bg-d-surface p-1 border border-line dark:border-d-line rounded-md self-start" role="tablist">
             <button type="button" onclick="filterProjects('all', this)" class="filter-btn px-3 py-1.5 text-xs font-semibold rounded bg-ink text-paper dark:bg-d-ink dark:text-d-paper transition-colors" data-i18n="filter_all">All</button>
-            <button type="button" onclick="filterProjects('ux', this)" class="filter-btn px-3 py-1.5 text-xs font-semibold rounded text-muted dark:text-d-muted hover:text-ink dark:hover:text-d-ink transition-colors" data-i18n="filter_ux">UI/UX</button>
-            <button type="button" onclick="filterProjects('systems', this)" class="filter-btn px-3 py-1.5 text-xs font-semibold rounded text-muted dark:text-d-muted hover:text-ink dark:hover:text-d-ink transition-colors" data-i18n="filter_sys">Systems</button>
+            <button type="button" onclick="filterProjects('research', this)" class="filter-btn px-3 py-1.5 text-xs font-semibold rounded text-muted dark:text-d-muted hover:text-ink dark:hover:text-d-ink transition-colors" data-i18n="filter_res">Research &amp; Audit</button>
+            <button type="button" onclick="filterProjects('product', this)" class="filter-btn px-3 py-1.5 text-xs font-semibold rounded text-muted dark:text-d-muted hover:text-ink dark:hover:text-d-ink transition-colors" data-i18n="filter_prod">Web &amp; UI</button>
           </div>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6" id="projects-grid">
 
           <!-- 1: Harmony FTI ITERA -->
-          <article data-category="ux" onclick="openModal('fti')" class="project-card group bg-surface dark:bg-d-surface border border-line dark:border-d-line rounded-lg overflow-hidden cursor-pointer hover:border-accent dark:hover:border-d-accent transition-colors flex flex-col">
+          <article data-category="research" onclick="openModal('fti')" class="project-card group bg-surface dark:bg-d-surface border border-line dark:border-d-line rounded-lg overflow-hidden cursor-pointer hover:border-accent dark:hover:border-d-accent transition-colors flex flex-col">
             <div class="aspect-[16/10] bg-paper dark:bg-d-paper border-b border-line dark:border-d-line overflow-hidden relative">
               <img src="./fti.png" alt="Harmony FTI ITERA Portal Redesign" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" onerror="this.style.display='none'">
             </div>
             <div class="p-6 flex-1 flex flex-col justify-between gap-4">
               <div>
-                <p class="font-mono text-[11px] text-accent dark:text-d-accent mb-2">UI/UX &middot; SUS &middot; Eye Tracking</p>
+                <p class="font-mono text-[11px] text-accent dark:text-d-accent mb-2">Usability Research &middot; Eye Tracking &middot; Figma</p>
                 <h3 class="text-lg font-bold leading-snug" data-i18n="c_fti_title">Harmony FTI ITERA Portal Redesign</h3>
                 <p class="text-sm text-muted dark:text-d-muted mt-2 leading-relaxed" data-i18n="c_fti_desc">
-                  Usability evaluation with 20 participants (novice vs. expert), gaze analysis using Tobii 4C, and a cleaner Figma redesign grounded in Nielsen's heuristics.
+                  Evaluated 10 core portal tasks across 20 respondents (novice vs. expert) using SUS, Tobii 4C eye tracking, and KLM timing, then redesigned the interface in Figma.
                 </p>
               </div>
               <span class="font-mono text-xs font-medium text-ink dark:text-d-ink underline underline-offset-4 decoration-line dark:decoration-d-line group-hover:decoration-accent dark:group-hover:decoration-d-accent" data-i18n="read_case">Read details &rarr;</span>
@@ -222,7 +214,7 @@
           </article>
 
           <!-- 2: Stase Coffee Landing Page -->
-          <article data-category="ux" onclick="openModal('stase')" class="project-card group bg-surface dark:bg-d-surface border border-line dark:border-d-line rounded-lg overflow-hidden cursor-pointer hover:border-accent dark:hover:border-d-accent transition-colors flex flex-col">
+          <article data-category="product" onclick="openModal('stase')" class="project-card group bg-surface dark:bg-d-surface border border-line dark:border-d-line rounded-lg overflow-hidden cursor-pointer hover:border-accent dark:hover:border-d-accent transition-colors flex flex-col">
             <div class="aspect-[16/10] bg-paper dark:bg-d-paper border-b border-line dark:border-d-line overflow-hidden relative">
               <img src="./stase.png" alt="Stase Coffee Landing Page Design" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
               <div class="hidden absolute inset-0 flex items-center justify-center font-mono text-xs text-muted dark:text-d-muted">
@@ -231,75 +223,88 @@
             </div>
             <div class="p-6 flex-1 flex flex-col justify-between gap-4">
               <div>
-                <p class="font-mono text-[11px] text-accent dark:text-d-accent mb-2">UI Design &middot; Figma &middot; Landing Page</p>
+                <p class="font-mono text-[11px] text-accent dark:text-d-accent mb-2">Landing Page &middot; Figma &middot; Brand Showcase</p>
                 <h3 class="text-lg font-bold leading-snug" data-i18n="c_stase_title">Stase Coffee Landing Page</h3>
                 <p class="text-sm text-muted dark:text-d-muted mt-2 leading-relaxed" data-i18n="c_stase_desc">
-                  High-contrast landing page exploration in Figma for a local coffee shop in Bandar Lampung—focusing on menu discovery, visual rhythm, and brand story.
+                  Editorial coffee-shop showcase in Figma built for menu lookbook discovery, store space storytelling, and clean mobile-to-desktop reading flow.
                 </p>
               </div>
               <span class="font-mono text-xs font-medium text-ink dark:text-d-ink underline underline-offset-4 decoration-line dark:decoration-d-line group-hover:decoration-accent dark:group-hover:decoration-d-accent" data-i18n="read_case">Read details &rarr;</span>
             </div>
           </article>
 
-          <!-- 3: OHS Risk Matrix -->
-          <article data-category="systems" onclick="openModal('hse')" class="project-card group bg-surface dark:bg-d-surface border border-line dark:border-d-line rounded-lg overflow-hidden cursor-pointer hover:border-accent dark:hover:border-d-accent transition-colors flex flex-col">
+          <!-- 3: etikitera.id -->
+          <article data-category="product" onclick="openModal('etik')" class="project-card group bg-surface dark:bg-d-surface border border-line dark:border-d-line rounded-lg overflow-hidden cursor-pointer hover:border-accent dark:hover:border-d-accent transition-colors flex flex-col">
             <div class="aspect-[16/10] bg-paper dark:bg-d-paper border-b border-line dark:border-d-line overflow-hidden relative">
-              <img src="./k3.jpeg" alt="OHS Risk Matrix Plantation Group 1" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" onerror="this.style.display='none'">
+              <img src="./etikitera.png" alt="Etik ITERA Reporting Platform" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+              <div class="hidden absolute inset-0 flex items-center justify-center font-mono text-xs text-muted dark:text-d-muted">
+                ./etikitera.png
+              </div>
             </div>
             <div class="p-6 flex-1 flex flex-col justify-between gap-4">
               <div>
-                <p class="font-mono text-[11px] text-muted dark:text-d-muted mb-2">System UX &middot; HIRADC</p>
-                <h3 class="text-lg font-bold leading-snug" data-i18n="c_hse_title">OHS Risk Matrix — Plantation Group 1</h3>
-                <p class="text-sm text-muted dark:text-d-muted mt-2 leading-relaxed" data-i18n="c_hse_desc">
-                  Structured hazard documentation and visual risk-rating workflows that helped field teams spot critical safety issues faster.
+                <p class="font-mono text-[11px] text-accent dark:text-d-accent mb-2">Web App UI &middot; Form Flow</p>
+                <h3 class="text-lg font-bold leading-snug" data-i18n="c_etik_title">etikitera.id — Ethics Reporting Portal</h3>
+                <p class="text-sm text-muted dark:text-d-muted mt-2 leading-relaxed" data-i18n="c_etik_desc">
+                  Structured reporting flow and dashboard interface for Komisi Etik Mahasiswa ITERA, designed to keep sensitive submissions straightforward and trustworthy.
                 </p>
               </div>
               <span class="font-mono text-xs font-medium text-ink dark:text-d-ink underline underline-offset-4 decoration-line dark:decoration-d-line group-hover:decoration-accent dark:group-hover:decoration-d-accent" data-i18n="read_case">Read details &rarr;</span>
             </div>
           </article>
 
-          <!-- 4: Work Order & Safety Induction -->
-          <article data-category="systems" onclick="openModal('hr')" class="project-card group bg-surface dark:bg-d-surface border border-line dark:border-d-line rounded-lg overflow-hidden cursor-pointer hover:border-accent dark:hover:border-d-accent transition-colors flex flex-col">
+          <!-- 4: SEMINARIN
+          <article data-category="product" onclick="openModal('seminarin')" class="project-card group bg-surface dark:bg-d-surface border border-line dark:border-d-line rounded-lg overflow-hidden cursor-pointer hover:border-accent dark:hover:border-d-accent transition-colors flex flex-col">
             <div class="aspect-[16/10] bg-paper dark:bg-d-paper border-b border-line dark:border-d-line overflow-hidden relative">
-              <img src="./hrd.jfif" alt="Work Order and Safety Induction Flow" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" onerror="this.style.display='none'">
+              <img src="./seminarin.png" alt="SEMINARIN Platform" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+              <div class="hidden absolute inset-0 flex items-center justify-center font-mono text-xs text-muted dark:text-d-muted">
+                ./seminarin.png
+              </div>
             </div>
             <div class="p-6 flex-1 flex flex-col justify-between gap-4">
               <div>
-                <p class="font-mono text-[11px] text-muted dark:text-d-muted mb-2">Onboarding UX &middot; Workflow</p>
-                <h3 class="text-lg font-bold leading-snug" data-i18n="c_hr_title">Work Order &amp; Safety Induction Flow</h3>
-                <p class="text-sm text-muted dark:text-d-muted mt-2 leading-relaxed" data-i18n="c_hr_desc">
-                  Simplified onboarding touchpoints and safety orientation materials that boosted readiness and manpower utilization by 15%.
+                <p class="font-mono text-[11px] text-accent dark:text-d-accent mb-2">Registration Flow &middot; Dashboard UI</p>
+                <h3 class="text-lg font-bold leading-snug" data-i18n="c_sem_title">SEMINARIN — Event Registration Platform</h3>
+                <p class="text-sm text-muted dark:text-d-muted mt-2 leading-relaxed" data-i18n="c_sem_desc">
+                  End-to-end seminar registration and management interface for PT Intrinsics Insight Indonesia, focused on clear participant sign-up and admin overview.
                 </p>
               </div>
               <span class="font-mono text-xs font-medium text-ink dark:text-d-ink underline underline-offset-4 decoration-line dark:decoration-d-line group-hover:decoration-accent dark:group-hover:decoration-d-accent" data-i18n="read_case">Read details &rarr;</span>
             </div>
-          </article>
+          </article> -->
 
         </div>
       </div>
     </section>
 
-    <!-- PROCESS -->
-    <section id="process" class="border-b border-line dark:border-d-line bg-surface dark:bg-d-surface transition-theme">
+    <!-- DELIVERABLES -->
+    <section id="deliverables" class="border-b border-line dark:border-d-line bg-surface dark:bg-d-surface transition-theme">
       <div class="max-w-6xl mx-auto px-6 py-16">
-        <p class="font-mono text-xs text-muted dark:text-d-muted uppercase tracking-wide mb-2" data-i18n="proc_kicker">How I work</p>
-        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mb-10" data-i18n="proc_title">Simple, evidence-based process</h2>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <div class="pt-4 border-t border-line dark:border-d-line">
-            <span class="font-mono text-xs text-accent dark:text-d-accent">01</span>
-            <h3 class="text-base font-bold mt-2 mb-1.5" data-i18n="proc_1_title">Audit the current flow</h3>
-            <p class="text-sm text-muted dark:text-d-muted leading-relaxed" data-i18n="proc_1_desc">Check existing screens, talk to users, and measure baseline usability before touching colors or layout.</p>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+          <div class="lg:col-span-4">
+            <p class="font-mono text-xs text-muted dark:text-d-muted uppercase tracking-wide mb-2" data-i18n="del_kicker">Deliverables</p>
+            <h2 class="text-2xl sm:text-3xl font-bold tracking-tight" data-i18n="del_title">What clients receive</h2>
+            <p class="text-sm text-muted dark:text-d-muted mt-3 leading-relaxed" data-i18n="del_desc">
+              Every project ends with practical files your team can review, test, or hand straight to development.
+            </p>
           </div>
-          <div class="pt-4 border-t border-line dark:border-d-line">
-            <span class="font-mono text-xs text-accent dark:text-d-accent">02</span>
-            <h3 class="text-base font-bold mt-2 mb-1.5" data-i18n="proc_2_title">Design with structure</h3>
-            <p class="text-sm text-muted dark:text-d-muted leading-relaxed" data-i18n="proc_2_desc">Build clear wireframes, component systems, and Figma prototypes focused on readability and real tasks.</p>
-          </div>
-          <div class="pt-4 border-t border-line dark:border-d-line">
-            <span class="font-mono text-xs text-accent dark:text-d-accent">03</span>
-            <h3 class="text-base font-bold mt-2 mb-1.5" data-i18n="proc_3_title">Test &amp; hand off cleanly</h3>
-            <p class="text-sm text-muted dark:text-d-muted leading-relaxed" data-i18n="proc_3_desc">Validate task speed and clarity, then deliver tidy specs or responsive code ready for launch.</p>
+          <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="p-5 bg-paper dark:bg-d-paper border border-line dark:border-d-line rounded-md">
+              <h3 class="text-sm font-bold mb-1" data-i18n="d1_t">Usability Audit Summary</h3>
+              <p class="text-xs text-muted dark:text-d-muted leading-relaxed" data-i18n="d1_d">Prioritized list of friction points, heuristic findings, and recommended fixes.</p>
+            </div>
+            <div class="p-5 bg-paper dark:bg-d-paper border border-line dark:border-d-line rounded-md">
+              <h3 class="text-sm font-bold mb-1" data-i18n="d2_t">Wireframes &amp; User Flows</h3>
+              <p class="text-xs text-muted dark:text-d-muted leading-relaxed" data-i18n="d2_d">Clear screen structure before visual polish so logic is agreed on early.</p>
+            </div>
+            <div class="p-5 bg-paper dark:bg-d-paper border border-line dark:border-d-line rounded-md">
+              <h3 class="text-sm font-bold mb-1" data-i18n="d3_t">Hi-Fi Figma &amp; Prototype</h3>
+              <p class="text-xs text-muted dark:text-d-muted leading-relaxed" data-i18n="d3_d">Clickable desktop and mobile mockups ready for stakeholder review or testing.</p>
+            </div>
+            <div class="p-5 bg-paper dark:bg-d-paper border border-line dark:border-d-line rounded-md">
+              <h3 class="text-sm font-bold mb-1" data-i18n="d4_t">Mini Design System</h3>
+              <p class="text-xs text-muted dark:text-d-muted leading-relaxed" data-i18n="d4_d">Reusable colors, typography scale, buttons, and form states for consistent scaling.</p>
+            </div>
           </div>
         </div>
       </div>
@@ -354,7 +359,7 @@
             <p id="modal-tools" class="text-sm font-semibold"></p>
           </div>
           <div class="p-4 bg-paper dark:bg-d-paper border border-line dark:border-d-line rounded-md">
-            <p class="font-mono text-[10px] text-accent dark:text-d-accent uppercase mb-1" data-i18n="modal_impact_label">Outcome</p>
+            <p class="font-mono text-[10px] text-accent dark:text-d-accent uppercase mb-1" data-i18n="modal_impact_label">Key Outcome</p>
             <p id="modal-impact" class="text-sm font-semibold"></p>
           </div>
         </div>
@@ -383,54 +388,57 @@
 
     const i18n = {
       en: {
-        nav_expertise: 'Expertise',
+        nav_expertise: 'Capabilities',
         nav_work: 'Work',
-        nav_process: 'Process',
+        nav_deliv: 'Deliverables',
         nav_contact: 'Contact',
         nav_cta: 'Get in touch',
         hero_role: 'UI/UX & Usability Engineer · Bandar Lampung',
         hero_title: 'Interfaces designed around how people actually read, decide, and click.',
-        hero_desc: "I'm Noval Geovany, an Industrial Engineering graduate specializing in usability testing, Figma interface design, and front-end implementation. I turn cluttered screens into clear, measurable products.",
+        hero_desc: "I'm Noval Geovany, an Industrial Engineering graduate focused on usability testing, Figma interface design, and responsive handoff. I help teams turn cluttered screens into clear products that users finish tasks on faster.",
         hero_cta_work: 'See selected work',
         hero_cta_cv: 'Download CV',
         hero_status: 'Open for projects',
         exp_kicker: 'Capabilities',
-        exp_title: 'What I actually help clients build',
+        exp_title: 'Focused on UI/UX, backed by usability data',
         exp_1_title: 'UX Research & Usability Testing',
-        exp_1_desc: 'Finding where users hesitate or drop off using System Usability Scale (SUS), eye tracking (Tobii 4C), KLM timing, and heuristic audits.',
+        exp_1_desc: 'Pinpointing where users hesitate or drop off using System Usability Scale (SUS), eye tracking (Tobii 4C), KLM timing, and heuristic audits.',
         exp_2_title: 'UI Design & Prototyping',
-        exp_2_desc: 'Clear hierarchy, accessible contrast, reusable Figma components, and interactive prototypes that feel like real products.',
-        exp_3_title: 'Front-End & Web Implementation',
-        exp_3_desc: 'Speaking the same language as developers—translating Figma frames cleanly into responsive HTML, Tailwind CSS, Laravel 12, and Filament.',
+        exp_2_desc: 'Clear hierarchy, accessible contrast, reusable Figma components, and interactive prototypes that feel ready for real users.',
+        exp_3_title: 'Design-to-Code Handoff',
+        exp_3_desc: 'Translating Figma layouts into clean responsive HTML and Tailwind CSS specs so developers ship exactly what was designed.',
         work_kicker: 'Selected Work',
-        work_title: 'Case Studies',
+        work_title: 'UI/UX & Web Case Studies',
         filter_all: 'All',
-        filter_ux: 'UI/UX',
-        filter_sys: 'Systems',
+        filter_res: 'Research & Audit',
+        filter_prod: 'Web & UI',
         read_case: 'Read details →',
         c_fti_title: 'Harmony FTI ITERA Portal Redesign',
-        c_fti_desc: "Usability evaluation with 20 participants (novice vs. expert), gaze analysis using Tobii 4C, and a cleaner Figma redesign grounded in Nielsen's heuristics.",
+        c_fti_desc: 'Evaluated 10 core portal tasks across 20 respondents (novice vs. expert) using SUS, Tobii 4C eye tracking, and KLM timing, then redesigned the interface in Figma.',
         c_stase_title: 'Stase Coffee Landing Page',
-        c_stase_desc: 'High-contrast landing page exploration in Figma for a local coffee shop in Bandar Lampung—focusing on menu discovery, visual rhythm, and brand story.',
-        c_hse_title: 'OHS Risk Matrix — Plantation Group 1',
-        c_hse_desc: 'Structured hazard documentation and visual risk-rating workflows that helped field teams spot critical safety issues faster.',
-        c_hr_title: 'Work Order & Safety Induction Flow',
-        c_hr_desc: 'Simplified onboarding touchpoints and safety orientation materials that boosted readiness and manpower utilization by 15%.',
-        proc_kicker: 'How I work',
-        proc_title: 'Simple, evidence-based process',
-        proc_1_title: 'Audit the current flow',
-        proc_1_desc: 'Check existing screens, talk to users, and measure baseline usability before touching colors or layout.',
-        proc_2_title: 'Design with structure',
-        proc_2_desc: 'Build clear wireframes, component systems, and Figma prototypes focused on readability and real tasks.',
-        proc_3_title: 'Test & hand off cleanly',
-        proc_3_desc: 'Validate task speed and clarity, then deliver tidy specs or responsive code ready for launch.',
+        c_stase_desc: 'Editorial coffee-shop showcase in Figma built for menu lookbook discovery, store space storytelling, and clean mobile-to-desktop reading flow.',
+        c_etik_title: 'etikitera.id — Ethics Reporting Portal',
+        c_etik_desc: 'Structured reporting flow and dashboard interface for Komisi Etik Mahasiswa ITERA, designed to keep sensitive submissions straightforward and trustworthy.',
+        c_sem_title: 'SEMINARIN — Event Registration Platform',
+        c_sem_desc: 'End-to-end seminar registration and management interface for PT Intrinsics Insight Indonesia, focused on clear participant sign-up and admin overview.',
+        del_kicker: 'Deliverables',
+        del_title: 'What clients receive',
+        del_desc: 'Every project ends with practical files your team can review, test, or hand straight to development.',
+        d1_t: 'Usability Audit Summary',
+        d1_d: 'Prioritized list of friction points, heuristic findings, and recommended fixes.',
+        d2_t: 'Wireframes & User Flows',
+        d2_d: 'Clear screen structure before visual polish so logic is agreed on early.',
+        d3_t: 'Hi-Fi Figma & Prototype',
+        d3_d: 'Clickable desktop and mobile mockups ready for stakeholder review or testing.',
+        d4_t: 'Mini Design System',
+        d4_d: 'Reusable colors, typography scale, buttons, and form states for consistent scaling.',
         con_kicker: 'Contact',
         con_title: "Got a website or app that feels clunky? Let's fix it.",
         con_desc: 'Available for freelance UI/UX redesigns, landing pages, usability audits, and full-time roles.',
         con_email: 'Send email',
         con_copy: 'Copy email',
         modal_tools_label: 'Tools & Methods',
-        modal_impact_label: 'Outcome',
+        modal_impact_label: 'Key Outcome',
         modal_challenge_label: 'The problem',
         modal_solution_label: 'What I did',
         copied: 'Email copied: stanislausnoval4@gmail.com'
@@ -438,125 +446,128 @@
       id: {
         nav_expertise: 'Keahlian',
         nav_work: 'Proyek',
-        nav_process: 'Cara Kerja',
+        nav_deliv: 'Output',
         nav_contact: 'Kontak',
-        nav_cta: 'Ngobrol yuk',
+        nav_cta: 'Diskusi yuk',
         hero_role: 'UI/UX & Usability Engineer · Bandar Lampung',
-        hero_title: 'Desain antarmuka yang ngikutin cara orang beneran baca, mikir, dan klik.',
-        hero_desc: 'Gua Noval Geovany, lulusan Teknik Industri yang fokus di pengujian usability, desain UI di Figma, dan implementasi front-end. Intinya: beresin tampilan yang bikin bingung jadi lebih jelas dan gampang dipakai.',
+        hero_title: 'Desain antarmuka yang mengikuti cara orang membaca, berpikir, dan klik.',
+        hero_desc: 'Saya Noval Geovany, lulusan Teknik Industri yang fokus pada pengujian usability, desain UI di Figma, dan handoff responsif. Saya membantu merapikan tampilan yang membingungkan menjadi produk yang jelas dan cepat dipakai.',
         hero_cta_work: 'Lihat proyek',
         hero_cta_cv: 'Unduh CV',
-        hero_status: 'Tersedia untuk proyek',
-        exp_kicker: 'Fokus',
-        exp_title: 'Yang biasa gua kerjain buat klien',
-        exp_1_title: 'Riset UX & Pengujian Usability',
-        exp_1_desc: 'Cari tahu di bagian mana pengguna sering bingung atau lama mikir lewat System Usability Scale (SUS), eye tracking (Tobii 4C), hitungan KLM, dan evaluasi heuristik.',
+        hero_status: 'Terbuka untuk proyek',
+        exp_kicker: 'Keahlian',
+        exp_title: 'Fokus di UI/UX, didukung data usability',
+        exp_1_title: 'Riset UX & Uji Usability',
+        exp_1_desc: 'Mencari bagian mana yang bikin pengguna ragu atau berhenti lewat System Usability Scale (SUS), eye tracking (Tobii 4C), hitungan KLM, dan evaluasi heuristik.',
         exp_2_title: 'Desain UI & Prototyping',
-        exp_2_desc: 'Hirarki visual yang jelas, kontras aman buat mata, komponen Figma yang rapi, dan prototipe interaktif yang terasa kayak produk beneran.',
-        exp_3_title: 'Implementasi Front-End & Web',
-        exp_3_desc: 'Bisa langsung jembatanin desain ke kode responsif pakai HTML, Tailwind CSS, Laravel 12, dan Filament biar hasil akhirnya sesuai rancangan.',
+        exp_2_desc: 'Hirarki visual yang jelas, kontras yang nyaman dilihat, komponen Figma yang rapi, dan prototipe interaktif yang siap diuji.',
+        exp_3_title: 'Handoff ke Kode Responsif',
+        exp_3_desc: 'Menerjemahkan rancangan Figma ke struktur HTML dan Tailwind CSS yang rapi supaya tim developer bisa langsung mengeksekusi sesuai desain.',
         work_kicker: 'Pilihan Karya',
-        work_title: 'Studi Kasus',
+        work_title: 'Studi Kasus UI/UX & Web',
         filter_all: 'Semua',
-        filter_ux: 'UI/UX',
-        filter_sys: 'Sistem',
+        filter_res: 'Riset & Audit',
+        filter_prod: 'Web & UI',
         read_case: 'Lihat detail →',
         c_fti_title: 'Redesign Portal Harmony FTI ITERA',
-        c_fti_desc: 'Evaluasi usability ke 20 responden (novice vs. expert), analisis arah pandang pakai Tobii 4C, lalu didesain ulang di Figma berdasarkan heuristik Nielsen.',
+        c_fti_desc: 'Menguji 10 tugas utama pada 20 responden (novice vs. expert) dengan SUS, eye tracking Tobii 4C, dan analisis KLM, lalu mendesain ulang tampilannya di Figma.',
         c_stase_title: 'Landing Page Stase Coffee',
-        c_stase_desc: 'Eksplorasi desain landing page di Figma untuk kedai kopi lokal di Bandar Lampung—fokus di kemudahan lihat menu, ritme visual, dan cerita brand.',
-        c_hse_title: 'Matriks Risiko K3 — Plantation Group 1',
-        c_hse_desc: 'Merapikan dokumen identifikasi bahaya dan alur penilaian risiko supaya tim lapangan bisa langsung nangkep prioritas keselamatan.',
-        c_hr_title: 'Alur Work Order & Induksi Keselamatan',
-        c_hr_desc: 'Menyederhanakan proses onboarding dan materi orientasi K3 yang berhasil naikin kesiapan tim dan efisiensi tenaga kerja sampai 15%.',
-        proc_kicker: 'Alur Kerja',
-        proc_title: 'Simpel dan berbasis data',
-        proc_1_title: 'Bedah kondisi sekarang',
-        proc_1_desc: 'Cek layar yang ada, lihat cara orang memakainya, dan ukur titik masalahnya sebelum mulai ubah warna atau layout.',
-        proc_2_title: 'Desain yang terstruktur',
-        proc_2_desc: 'Bikin wireframe yang jelas, komponen Figma yang konsisten, dan fokus supaya tugas utama pengguna cepat selesai.',
-        proc_3_title: 'Uji ulang & serah terima',
-        proc_3_desc: 'Pastikan waktu kerja dan kejelasannya membaik, lalu serahin spesifikasi atau kode responsif yang siap dipakai.',
+        c_stase_desc: 'Desain flagship kedai kopi di Figma dengan fokus pada katalog menu lookbook, ruang kedai, dan alur baca yang rapi di mobile maupun desktop.',
+        c_etik_title: 'etikitera.id — Portal Pelaporan Etik',
+        c_etik_desc: 'Alur pelaporan dan antarmuka dashboard untuk Komisi Etik Mahasiswa ITERA agar pengajuan laporan terasa sederhana, jelas, dan tepercaya.',
+        c_sem_title: 'SEMINARIN — Platform Registrasi Event',
+        c_sem_desc: 'Antarmuka pendaftaran seminar dan pengelolaan peserta untuk PT Intrinsics Insight Indonesia, fokus pada kemudahan daftar dan ringkasan admin.',
+        del_kicker: 'Output Proyek',
+        del_title: 'Yang klien dapatkan',
+        del_desc: 'Setiap proyek ditutup dengan file yang siap direview, diuji ke pengguna, atau langsung masuk ke tahap development.',
+        d1_t: 'Ringkasan Audit Usability',
+        d1_d: 'Daftar prioritas masalah, temuan heuristik, dan saran perbaikan yang konkret.',
+        d2_t: 'Wireframe & Alur Pengguna',
+        d2_d: 'Struktur halaman yang jelas sebelum masuk ke visual agar alurnya sepakat sejak awal.',
+        d3_t: 'Desain Hi-Fi & Prototipe Figma',
+        d3_d: 'Tampilan desktop dan mobile yang bisa diklik untuk presentasi atau uji pengguna.',
+        d4_t: 'Mini Design System',
+        d4_d: 'Aturan warna, tipografi, tombol, dan form agar desain tetap konsisten saat dikembangkan.',
         con_kicker: 'Kontak',
-        con_title: 'Punya web atau aplikasi yang masih bikin pengguna bingung? Yuk beresin.',
-        con_desc: 'Terbuka buat proyek freelance redesign UI/UX, landing page, audit usability, maupun posisi full-time.',
+        con_title: 'Punya web atau aplikasi yang terasa ribet dipakai? Mari bereskan.',
+        con_desc: 'Tersedia untuk freelance redesign UI/UX, landing page, audit usability, maupun posisi full-time.',
         con_email: 'Kirim email',
         con_copy: 'Salin email',
         modal_tools_label: 'Alat & Metode',
-        modal_impact_label: 'Hasil',
+        modal_impact_label: 'Hasil Utama',
         modal_challenge_label: 'Masalahnya',
-        modal_solution_label: 'Yang dikerjakan',
+        modal_solution_label: 'Yang saya kerjakan',
         copied: 'Email disalin: stanislausnoval4@gmail.com'
       }
     };
 
     const caseStudies = {
       fti: {
-        tag: { en: 'UI/UX & Research', id: 'UI/UX & Riset' },
+        tag: { en: 'Usability Research · Figma', id: 'Riset Usability · Figma' },
         title: { en: 'Harmony FTI ITERA Portal Redesign', id: 'Redesign Portal Harmony FTI ITERA' },
         tools: 'Figma, SUS, Tobii Eye Tracker 4C, KLM, Heuristic Eval',
         impact: {
-          en: 'All 20 respondents completed tasks faster with stronger SUS clarity',
-          id: 'Semua 20 responden menyelesaikan tugas lebih cepat dan skor SUS meningkat'
+          en: 'All 20 respondents finished tasks faster on the redesign (94.4s mean gap before loading checks)',
+          id: 'Semua 20 responden selesai lebih cepat pada desain baru (selisih rata-rata 94,4 detik)'
         },
         challenge: {
-          en: 'Both new and experienced students ran into unclear menus, extra clicks, and visual clutter when using the portal for everyday academic tasks.',
-          id: 'Mahasiswa baru maupun yang sudah sering pakai sama-sama nemuin menu yang kurang jelas, klik berlebih, dan tampilan yang terlalu padat.'
+          en: 'Students (both novice and experienced) faced unclear menus, extra navigation steps, and visual clutter across routine academic tasks.',
+          id: 'Mahasiswa baru maupun yang sudah terbiasa sama-sama menghadapi menu yang kurang jelas, langkah navigasi berlebih, dan tampilan yang padat.'
         },
         solution: {
-          en: 'Ran a 20-participant usability test combining SUS scores, eye-tracking gaze data, and Keystroke-Level Model (KLM) checks. Rebuilt the interface in Figma with cleaner navigation and clearer visual hierarchy.',
-          id: 'Melakukan pengujian usability ke 20 responden gabungan skor SUS, data eye tracking, dan pengecekan KLM. Setelah itu tampilan dibangun ulang di Figma dengan navigasi dan hirarki visual yang jauh lebih rapi.'
+          en: 'Ran a 20-participant usability evaluation across 10 tasks combining SUS scores, Tobii 4C eye-tracking gaze data, and Keystroke-Level Model (KLM) sensitivity checks. Redesigned the entire interface in Figma around clearer navigation and visual hierarchy.',
+          id: 'Melakukan evaluasi usability terhadap 20 responden pada 10 tugas menggunakan skor SUS, data arah pandang Tobii 4C, dan analisis KLM. Setelah itu tampilan didesain ulang di Figma dengan navigasi dan hirarki visual yang lebih rapi.'
         }
       },
       stase: {
-        tag: { en: 'UI Design · Figma', id: 'Desain UI · Figma' },
+        tag: { en: 'Landing Page · Figma', id: 'Landing Page · Figma' },
         title: { en: 'Stase Coffee Landing Page', id: 'Landing Page Stase Coffee' },
-        tools: 'Figma, Auto Layout, Typography System, Landing Page UX',
+        tools: 'Figma, Auto Layout, Editorial Grid, Responsive Layout',
         impact: {
-          en: 'Clearer menu scanning and stronger brand personality',
-          id: 'Menu lebih gampang dipindai dan karakter brand lebih menonjol'
+          en: 'Clearer menu discovery and stronger brand identity across mobile & desktop',
+          id: 'Menu lebih mudah ditemukan dan karakter brand lebih kuat di mobile maupun desktop'
         },
         challenge: {
-          en: 'Most local coffee shop pages look identical and bury the actual menu under heavy banners. The goal was a clean showcase that still feels warm and easy to browse on mobile and desktop.',
-          id: 'Banyak landing page kedai kopi lokal tampilannya mirip-mirip dan bikin daftar menu tenggelam di bawah banner besar. Tujuannya bikin etalase web yang bersih, hangat, dan gampang dijelajahi.'
+          en: 'Coffee shop websites often look generic and hide actual menus behind oversized promos. Stase Coffee needed a showcase inspired by modern specialty coffee brands.',
+          id: 'Banyak website kedai kopi terlihat seragam dan menyembunyikan menu di balik promo besar. Stase Coffee butuh tampilan yang bersih ala brand kopi modern.'
         },
         solution: {
-          en: 'Designed a structured landing page in Figma with high-contrast typography, dedicated menu discovery sections, clear space for the brand story, and an editorial layout inspired by modern specialty coffee brands.',
-          id: 'Merancang landing page terstruktur di Figma dengan tipografi kontras tinggi, bagian eksplorasi menu yang jelas, ruang cerita brand, dan tata letak editorial yang bersih.'
+          en: 'Designed a structured landing page in Figma featuring a curated menu lookbook, store space showcase, brand story sections, and high-contrast typography.',
+          id: 'Merancang landing page terstruktur di Figma yang memuat lookbook menu pilihan, tampilan ruang kedai, cerita brand, dan tipografi kontras tinggi.'
         }
       },
-      hse: {
-        tag: { en: 'System UX · HIRADC', id: 'Sistem UX · HIRADC' },
-        title: { en: 'OHS Risk Matrix — Plantation Group 1', id: 'Matriks Risiko K3 — Plantation Group 1' },
-        tools: 'HIRADC, Job Safety Analysis, Information Architecture',
+      etik: {
+        tag: { en: 'Web App UI · Reporting Flow', id: 'Web App UI · Alur Pelaporan' },
+        title: { en: 'etikitera.id — Ethics Reporting Portal', id: 'etikitera.id — Portal Pelaporan Etik' },
+        tools: 'UI Architecture, Form UX, Responsive Web Design',
         impact: {
-          en: 'Brought high-risk workplace hazards down to Low-Medium rating',
-          id: 'Menurunkan tingkat risiko kerja tinggi ke kategori Rendah-Sedang'
+          en: 'Live ethics violation reporting portal for Komisi Etik Mahasiswa ITERA',
+          id: 'Portal pelaporan etik aktif yang dipakai Komisi Etik Mahasiswa ITERA'
         },
         challenge: {
-          en: 'Hazard reports needed a clearer structure so field teams could quickly tell which safety issues needed immediate action.',
-          id: 'Laporan bahaya butuh struktur visual yang lebih jelas supaya tim lapangan langsung tahu mana risiko yang harus segera ditangani.'
+          en: 'Submitting an ethics report requires trust, clear privacy expectations, and a form flow that doesn’t overwhelm students.',
+          id: 'Mengirim laporan etik butuh rasa aman, kejelasan alur privasi, dan formulir yang tidak membingungkan mahasiswa.'
         },
         solution: {
-          en: 'Reorganized HIRADC documentation and risk-rating workflows into a consistent, scannable matrix that lowered ambiguity.',
-          id: 'Menyusun ulang dokumentasi HIRADC dan alur penilaian risiko jadi matriks yang konsisten dan cepat dibaca.'
+          en: 'Designed and launched the reporting interface and admin dashboard with clear step grouping, readable validation feedback, and calm visual contrast.',
+          id: 'Merancang dan meluncurkan antarmuka pelaporan serta dashboard admin dengan pengelompokan langkah yang jelas, umpan balik validasi yang mudah dibaca, dan kontras visual yang tenang.'
         }
       },
-      hr: {
-        tag: { en: 'Onboarding UX · Workflow', id: 'Onboarding UX · Alur Kerja' },
-        title: { en: 'Work Order & Safety Induction Flow', id: 'Alur Work Order & Induksi Keselamatan' },
-        tools: 'Process Mapping, Onboarding Design, Workload Analysis',
+      seminarin: {
+        tag: { en: 'Event Platform · UI Flow', id: 'Platform Event · Alur UI' },
+        title: { en: 'SEMINARIN — Event Registration Platform', id: 'SEMINARIN — Platform Registrasi Event' },
+        tools: 'UI Design, Registration Flow, Admin Dashboard',
         impact: {
-          en: '15% gain in onboarding efficiency & manpower utilization',
-          id: 'Efisiensi onboarding dan pemanfaatan tenaga kerja naik 15%'
+          en: 'Streamlined participant registration & management for PT Intrinsics Insight Indonesia',
+          id: 'Pendaftaran peserta dan manajemen acara lebih rapi untuk PT Intrinsics Insight Indonesia'
         },
         challenge: {
-          en: 'New hires had to piece together scattered orientation documents during their first weeks on site.',
-          id: 'Karyawan baru harus memahami materi orientasi dan work order yang tersebar di minggu-minggu awal kerja.'
+          en: 'Event participants needed a frictionless sign-up experience, while organizers needed one clear screen to track registrations.',
+          id: 'Peserta butuh proses daftar yang ringkas, sementara panitia butuh satu layar yang jelas untuk memantau pendaftaran.'
         },
         solution: {
-          en: 'Streamlined the onboarding flow and safety induction materials into a clear step-by-step orientation process.',
-          id: 'Menyederhanakan alur onboarding dan materi induksi K3 menjadi proses orientasi bertahap yang jelas.'
+          en: 'Built a focused registration flow and clean management interface prioritizing scannable event info, clear calls-to-action, and simple status tracking.',
+          id: 'Membangun alur pendaftaran yang fokus dan antarmuka manajemen yang bersih dengan informasi acara yang cepat dipindai serta tombol aksi yang jelas.'
         }
       }
     };
@@ -641,7 +652,6 @@
       });
     }
 
-    // Init
     setLanguage(currentLang);
   </script>
 </body>
